@@ -18,6 +18,11 @@ spec:
         image: nigel95/picture-of-the-day
         ports:
         - containerPort: 8080
+        resources:
+          requests:
+            memory: 48Mi
+          limits:
+            memory: 128Mi
         livenessProbe:
           httpGet:
             scheme: HTTP
